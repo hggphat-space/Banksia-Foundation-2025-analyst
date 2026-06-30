@@ -1,0 +1,165 @@
+Application_ID,Organisation_ID,Contact_ID,Form_Created,Updated,Award_Category,Progress_Pct,Form_Status,Extension_Flag,Withdrawn_Flag,Outcome_Label,Called_As_Part_Of_Downloads,Notes_Present,Withdrawn_Entry_Kit_Note_Present,Issue_Type
+APP-001,ORG-001,CONTACT-001,2024-08-14,2024-08-14,No Category Selected,0,Open,No,Yes,Withdrawn,Yes,Yes,No,Follow-up Activity
+APP-002,ORG-002,CONTACT-002,2024-08-15,2024-08-15,No Category Selected,0,Open,No,Yes,Withdrawn,Yes,Yes,Yes,No Response
+APP-003,ORG-003,CONTACT-003,2024-08-19,2024-09-20,No Category Selected,19,Open,No,Yes,Withdrawn,Yes,Yes,Yes,Next Year Opportunity
+APP-004,ORG-004,CONTACT-004,2024-08-20,2024-08-20,No Category Selected,0,Open,No,Yes,Withdrawn,Yes,Yes,Yes,Duplicate
+APP-005,ORG-005,CONTACT-005,2024-09-10,2024-12-11,Agriculture and Primary Industries Award,100,Closed,No,No,Submitted,Yes,Yes,No,Category Confusion
+APP-006,ORG-006,CONTACT-006,2024-09-12,2024-12-11,Agriculture and Primary Industries Award,100,Closed,No,No,Submitted,Yes,Yes,No,Category Confusion
+APP-007,ORG-007,CONTACT-007,2024-08-28,2024-08-28,No Category Selected,0,Open,No,Yes,Withdrawn,Yes,Yes,Yes,Next Year Opportunity
+APP-008,ORG-008,CONTACT-008,2024-09-05,2024-12-12,Small to Medium Business Leadership Award,88,Open,No,Yes,Withdrawn,Yes,Yes,No,No Response
+APP-009,ORG-009,CONTACT-009,2024-11-18,2024-12-13,Agriculture and Primary Industries Award,100,Closed,No,No,Submitted,Yes,Yes,No,Follow-up Activity
+APP-010,ORG-010,CONTACT-010,2024-11-24,2024-12-04,Agriculture and Primary Industries Award,100,Closed,No,No,Submitted,Yes,Yes,No,Follow-up Activity
+APP-011,ORG-011,CONTACT-011,2024-11-27,2024-12-16,Agriculture and Primary Industries Award,100,Closed,No,No,Submitted,Yes,Yes,No,Follow-up Activity
+APP-012,ORG-012,CONTACT-012,2024-09-12,2024-09-20,Circular Economy Award,20,Open,No,Yes,Withdrawn,Yes,Yes,No,Timing / Capacity
+APP-013,ORG-013,CONTACT-013,2024-12-05,2024-12-12,Agriculture and Primary Industries Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-014,ORG-014,CONTACT-014,2024-09-13,2024-09-13,No Category Selected,0,Open,No,Yes,Withdrawn,,No,Yes,Duplicate
+APP-015,ORG-014,CONTACT-014,2024-09-13,2024-11-01,Tourism and Destinations Award,38,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-016,ORG-015,CONTACT-015,2024-12-11,2024-12-16,Agriculture and Primary Industries Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-017,ORG-016,CONTACT-016,2024-09-19,2024-09-19,No Category Selected,0,Open,No,Yes,Withdrawn,,Yes,No,Timing / Capacity
+APP-018,ORG-017,CONTACT-017,2024-09-19,2024-09-20,"Healthy Planet, Healthy People Award",59,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-019,ORG-018,CONTACT-018,2024-12-13,2024-12-13,Agriculture and Primary Industries Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-020,ORG-019,CONTACT-019,2024-09-18,2024-12-16,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-021,ORG-020,CONTACT-020,2024-09-30,2024-09-30,Tourism and Destinations Award,28,Open,No,Yes,Withdrawn,,Yes,Yes,Timing / Capacity
+APP-022,ORG-021,CONTACT-021,2024-09-30,2024-10-09,Large Business Leadership Award,25,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-023,ORG-022,CONTACT-022,2024-10-09,2024-12-03,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Funding / Payment
+APP-024,ORG-023,CONTACT-023,2024-10-03,2024-12-13,Biodiversity Award,20,Open,No,Yes,Withdrawn,,Yes,No,Next Year Opportunity
+APP-025,ORG-024,CONTACT-024,2024-10-25,2024-11-29,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-026,ORG-025,CONTACT-025,2024-11-06,2024-12-03,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,Yes,Funding / Payment
+APP-027,ORG-026,CONTACT-026,2024-10-09,2024-10-09,Energy Innovation Award,13,Open,No,Yes,Withdrawn,,Yes,No,Next Year Opportunity
+APP-028,ORG-027,CONTACT-027,2024-11-19,2024-12-12,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-029,ORG-028,CONTACT-028,2024-10-10,2024-10-14,Tourism and Destinations Award,71,Open,No,Yes,Withdrawn,,Yes,No,Funding / Payment
+APP-030,ORG-029,CONTACT-029,2024-11-22,2024-12-12,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-031,ORG-030,CONTACT-005,2024-10-12,2024-10-12,No Category Selected,0,Open,No,Yes,Withdrawn,Yes,No,Yes,Duplicate
+APP-032,ORG-031,CONTACT-030,2024-11-25,2024-12-09,Biodiversity Award,100,Closed,No,No,Submitted,Yes,Yes,No,Follow-up Activity
+APP-033,ORG-032,CONTACT-031,2024-11-27,2024-12-11,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-034,ORG-033,CONTACT-032,2024-12-11,2024-12-19,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-035,ORG-034,CONTACT-033,2024-12-12,2024-12-12,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Category Confusion
+APP-036,ORG-035,CONTACT-034,2024-10-16,2024-10-16,No Category Selected,0,Open,No,Yes,Withdrawn,,Yes,No,Next Year Opportunity
+APP-037,ORG-036,CONTACT-035,2024-12-16,2024-12-19,Biodiversity Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-038,ORG-037,CONTACT-036,2024-09-09,2024-12-11,Built Environment and Infrastructure Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-039,ORG-038,CONTACT-037,2024-09-26,2024-12-11,Built Environment and Infrastructure Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-040,ORG-039,CONTACT-038,2024-11-05,2024-11-06,Built Environment and Infrastructure Award,100,Closed,No,No,Submitted,,Yes,Yes,Follow-up Activity
+APP-041,ORG-040,CONTACT-039,2024-11-08,2024-12-18,Built Environment and Infrastructure Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-042,ORG-041,CONTACT-040,2024-10-25,2024-10-25,"Healthy Planet, Healthy People Award",11,Open,No,Yes,Withdrawn,,Yes,No,No Response
+APP-043,ORG-042,CONTACT-041,2024-10-30,2024-11-07,Marketing and Communications for Impact Award,25,Open,No,Yes,Withdrawn,,Yes,Yes,Funding / Payment
+APP-044,ORG-043,CONTACT-042,2024-11-14,2024-12-16,Built Environment and Infrastructure Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-045,ORG-044,CONTACT-043,2024-12-06,2024-12-16,Built Environment and Infrastructure Award,100,Closed,No,No,Submitted,,Yes,Yes,Funding / Payment
+APP-046,ORG-045,CONTACT-044,2024-12-13,2024-12-13,Built Environment and Infrastructure Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-047,ORG-046,CONTACT-045,2024-12-13,2024-12-16,Built Environment and Infrastructure Award,100,Closed,No,No,Submitted,,Yes,Yes,Follow-up Activity
+APP-048,ORG-047,CONTACT-046,2024-08-21,2024-12-18,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,Yes,Follow-up Activity
+APP-049,ORG-048,CONTACT-047,2024-11-01,2024-11-01,No Category Selected,0,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-050,ORG-049,CONTACT-048,2024-11-01,2024-11-01,Circular Economy Award,3,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-051,ORG-050,CONTACT-049,2024-09-24,2024-12-12,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-052,ORG-051,CONTACT-050,2024-10-01,2024-12-09,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-053,ORG-030,CONTACT-005,2024-10-12,2024-12-17,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,No,Category Confusion
+APP-054,ORG-052,CONTACT-051,2024-11-05,2024-12-16,Technology for Impact Award,75,Open,No,No,Open Partial,,Yes,No,Category Confusion
+APP-055,ORG-053,CONTACT-052,2024-11-05,2024-12-13,Business Services and Solutions Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-056,ORG-054,CONTACT-053,2024-11-21,2024-12-13,Business Services and Solutions Award,100,Closed,No,No,Submitted,No,Yes,No,Other Note
+APP-057,ORG-055,CONTACT-054,2024-11-05,2024-11-05,Biodiversity Award,34,Open,No,Yes,Withdrawn,,Yes,No,Timing / Capacity
+APP-058,ORG-056,CONTACT-055,2024-12-04,2024-12-13,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,No,Category Confusion
+APP-059,ORG-057,CONTACT-056,2024-12-04,2024-12-11,Business Services and Solutions Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-060,ORG-058,CONTACT-057,2024-12-12,2024-12-13,Business Services and Solutions Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-061,ORG-059,CONTACT-058,2024-12-12,2024-12-13,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-062,ORG-060,CONTACT-059,2024-12-15,2024-12-21,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,Yes,Follow-up Activity
+APP-063,ORG-061,CONTACT-060,2024-12-16,2024-12-16,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-064,ORG-062,CONTACT-061,2024-11-07,2024-11-07,Marketing and Communications for Impact Award,13,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-065,ORG-014,CONTACT-014,2024-11-08,2024-11-08,Built Environment and Infrastructure Award,2,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-066,ORG-063,CONTACT-062,2024-12-18,2024-12-20,Business Services and Solutions Award,100,Closed,No,No,Submitted,,Yes,No,Category Confusion
+APP-067,ORG-064,CONTACT-063,2024-11-11,2024-11-11,Built Environment and Infrastructure Award,3,Open,No,Yes,Withdrawn,,Yes,No,Other Note
+APP-068,ORG-065,CONTACT-064,2024-08-20,2024-12-18,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-069,ORG-066,CONTACT-005,2024-09-10,2024-12-11,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-070,ORG-067,CONTACT-065,2024-11-12,2024-12-16,Technology for Impact Award,88,Open,No,Yes,Withdrawn,,Yes,No,Next Year Opportunity
+APP-071,ORG-068,CONTACT-066,2024-10-10,2024-12-11,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-072,ORG-049,CONTACT-067,2024-10-23,2024-12-14,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Funding / Payment
+APP-073,ORG-069,CONTACT-068,2024-10-24,2024-12-09,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Next Year Opportunity
+APP-074,ORG-070,CONTACT-069,2024-10-24,2024-12-12,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,No Response
+APP-075,ORG-071,CONTACT-070,2024-10-25,2024-12-03,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-076,ORG-072,CONTACT-071,2024-11-18,2024-11-18,"Healthy Planet, Healthy People Award",38,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-077,ORG-073,CONTACT-072,2024-11-18,2024-11-18,No Category Selected,25,Open,No,Yes,Withdrawn,,Yes,No,No Response
+APP-078,ORG-074,CONTACT-073,2024-10-30,2024-12-11,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-079,ORG-075,CONTACT-074,2024-11-01,2024-12-03,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-080,ORG-039,CONTACT-038,2024-11-06,2024-11-06,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-081,ORG-076,CONTACT-075,2024-11-19,2024-11-19,No Category Selected,0,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-082,ORG-077,CONTACT-076,2024-11-13,2024-12-19,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-083,ORG-078,CONTACT-077,2024-11-19,2024-12-13,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-084,ORG-079,CONTACT-078,2024-11-21,2024-11-21,No Category Selected,0,Open,No,Yes,Withdrawn,,Yes,No,Category Confusion
+APP-085,ORG-080,CONTACT-079,2024-11-21,2024-11-21,Built Environment and Infrastructure Award,13,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-086,ORG-081,CONTACT-080,2024-11-22,2024-11-22,Circular Economy Award,2,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-087,ORG-082,CONTACT-081,2024-11-21,2024-12-16,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-088,ORG-083,CONTACT-082,2024-11-25,2024-12-18,Circular Economy Award,100,Closed,,No,Submitted,,Yes,No,Follow-up Activity
+APP-089,ORG-084,CONTACT-083,2024-12-05,2024-12-05,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-090,ORG-085,CONTACT-084,2024-12-06,2024-12-11,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-091,ORG-009,CONTACT-009,2024-12-06,2024-12-16,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-092,ORG-086,CONTACT-085,2024-12-12,2024-12-16,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-093,ORG-087,CONTACT-086,2024-11-26,2024-11-26,Diversity and Inclusion Award,25,Open,No,Yes,Withdrawn,,Yes,No,Funding / Payment
+APP-094,ORG-088,CONTACT-087,2024-11-26,2024-11-26,"Healthy Planet, Healthy People Award",25,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-095,ORG-089,CONTACT-088,2024-11-26,2024-11-26,Biodiversity Award,2,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-096,ORG-090,CONTACT-089,2024-12-13,2024-12-16,Circular Economy Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-097,ORG-091,CONTACT-090,2024-11-26,2024-11-26,No Category Selected,0,Open,No,Yes,Withdrawn,,No,Yes,Duplicate
+APP-098,ORG-091,CONTACT-090,2024-11-26,2024-11-26,Marketing and Communications for Impact Award,13,Open,No,Yes,Withdrawn,,Yes,No,Follow-up Activity
+APP-099,ORG-015,CONTACT-015,2024-12-16,2024-12-18,Circular Economy Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-100,ORG-092,CONTACT-091,2024-10-08,2024-12-16,Diversity and Inclusion Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-101,ORG-093,CONTACT-092,2024-11-11,2024-12-16,Diversity and Inclusion Award,100,Closed,No,No,Submitted,,Yes,No,Category Confusion
+APP-102,ORG-094,CONTACT-093,2024-11-22,2024-12-13,Diversity and Inclusion Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-103,ORG-095,CONTACT-094,2024-11-28,2024-11-28,Biodiversity Award,45,Open,No,Yes,Withdrawn,,Yes,No,Other Note
+APP-104,ORG-096,CONTACT-095,2024-11-26,2024-12-13,Diversity and Inclusion Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-105,ORG-097,CONTACT-096,2024-12-06,2024-12-06,Diversity and Inclusion Award,100,Closed,No,No,Submitted,,Yes,Yes,Funding / Payment
+APP-106,ORG-098,CONTACT-097,2024-12-02,2024-12-02,Marketing and Communications for Impact Award,39,Open,No,Yes,Withdrawn,,Yes,No,Category Confusion
+APP-107,ORG-099,CONTACT-098,2024-12-03,2024-12-03,Biodiversity Award,100,Open,No,Yes,Withdrawn,,Yes,No,Funding / Payment
+APP-108,ORG-100,CONTACT-099,2024-12-10,2024-12-11,Diversity and Inclusion Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-109,ORG-101,CONTACT-100,2024-12-03,2024-12-03,Circular Economy Award,34,Open,No,Yes,Withdrawn,,Yes,No,Category Confusion
+APP-110,ORG-102,CONTACT-101,2024-12-03,2024-12-03,Business Services and Solutions Award,50,Open,No,Yes,Withdrawn,,Yes,No,Timing / Capacity
+APP-111,ORG-103,CONTACT-102,2024-12-13,2024-12-13,Diversity and Inclusion Award,100,Closed,No,No,Submitted,,Yes,Yes,Funding / Payment
+APP-112,ORG-104,CONTACT-103,2024-11-01,2024-11-14,Energy Innovation Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-113,ORG-105,CONTACT-104,2024-12-04,2024-12-12,Supply Chain and Responsible Procurement Award,9,Open,No,Yes,Withdrawn,,Yes,No,Other Note
+APP-114,ORG-106,CONTACT-105,2024-11-06,2024-11-28,Energy Innovation Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-115,ORG-107,CONTACT-106,2024-11-28,2024-12-18,Energy Innovation Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-116,ORG-105,CONTACT-104,2024-12-04,2024-12-20,Energy Innovation Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-117,ORG-108,CONTACT-107,2024-12-06,2024-12-06,Energy Innovation Award,100,Closed,No,No,Submitted,,Yes,No,Follow-up Activity
+APP-118,ORG-109,CONTACT-108,2024-12-12,2024-12-16,Energy Innovation Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-119,ORG-110,CONTACT-109,2024-12-16,2024-12-16,Energy Innovation Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-120,ORG-111,CONTACT-110,2024-12-05,2024-12-05,"Healthy Planet, Healthy People Award",25,Open,No,Yes,Withdrawn,,Yes,No,Other Note
+APP-121,ORG-112,CONTACT-111,2024-11-15,2024-12-16,"Healthy Planet, Healthy People Award",100,Closed,No,No,Submitted,,No,No,No Notes
+APP-122,ORG-113,CONTACT-112,2024-11-17,2024-11-25,"Healthy Planet, Healthy People Award",100,Closed,No,No,Submitted,,Yes,No,Category Confusion
+APP-123,ORG-114,CONTACT-113,2024-11-26,2024-12-04,"Healthy Planet, Healthy People Award",100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-124,ORG-115,CONTACT-114,2024-12-09,2024-12-15,"Healthy Planet, Healthy People Award",100,Closed,No,No,Submitted,,No,No,No Notes
+APP-125,ORG-116,CONTACT-115,2024-12-17,2024-12-19,"Healthy Planet, Healthy People Award",100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-126,ORG-117,CONTACT-116,2024-11-04,2024-12-12,Large Business Leadership Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-127,ORG-092,CONTACT-091,2024-12-10,2024-12-16,Large Business Leadership Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-128,ORG-118,CONTACT-117,2024-12-10,2024-12-16,Large Business Leadership Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-129,ORG-119,CONTACT-118,2024-12-12,2024-12-18,Large Business Leadership Award,100,Closed,No,No,Submitted,,Yes,Yes,Funding / Payment
+APP-130,ORG-120,CONTACT-119,2024-10-15,2024-12-13,Marketing and Communications for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-131,ORG-121,CONTACT-120,2024-12-10,2024-12-13,Biodiversity Award,50,Open,No,Yes,Withdrawn,,Yes,No,Next Year Opportunity
+APP-132,ORG-054,CONTACT-053,2024-11-04,2024-12-13,Marketing and Communications for Impact Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-133,ORG-122,CONTACT-121,2024-11-13,2024-12-12,Marketing and Communications for Impact Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-134,ORG-123,CONTACT-122,2024-11-25,2024-12-11,Marketing and Communications for Impact Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-135,ORG-058,CONTACT-057,2024-12-12,2024-12-13,Marketing and Communications for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-136,ORG-124,CONTACT-123,2024-11-02,2024-12-16,Small to Medium Business Leadership Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-137,ORG-037,CONTACT-036,2024-12-03,2024-12-11,Small to Medium Business Leadership Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-138,ORG-125,CONTACT-124,2024-12-12,2024-12-12,Small to Medium Business Leadership Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-139,ORG-046,CONTACT-045,2024-12-13,2024-12-16,Small to Medium Business Leadership Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-140,ORG-126,CONTACT-125,2024-11-26,2024-12-18,Supply Chain and Responsible Procurement Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-141,ORG-127,CONTACT-126,2024-12-04,2024-12-13,Supply Chain and Responsible Procurement Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-142,ORG-128,CONTACT-127,2024-12-06,2024-12-06,Supply Chain and Responsible Procurement Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-143,ORG-034,CONTACT-033,2024-12-12,2024-12-12,No Category Selected,0,Open,No,Yes,Withdrawn,,No,No,No Notes
+APP-144,ORG-129,CONTACT-128,2024-12-11,2024-12-16,Supply Chain and Responsible Procurement Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-145,ORG-130,CONTACT-129,2024-12-11,2024-12-13,Supply Chain and Responsible Procurement Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-146,ORG-131,CONTACT-130,2024-10-15,2024-12-16,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-147,ORG-075,CONTACT-074,2024-11-01,2024-12-03,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-148,ORG-039,CONTACT-038,2024-11-06,2024-11-06,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-149,ORG-105,CONTACT-104,2024-11-06,2024-12-19,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-150,ORG-085,CONTACT-084,2024-11-11,2024-12-10,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-151,ORG-132,CONTACT-131,2024-11-28,2024-12-16,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-152,ORG-133,CONTACT-132,2024-12-13,2024-12-13,Business Services and Solutions Award,20,Open,No,Yes,Withdrawn,,Yes,No,Next Year Opportunity
+APP-153,ORG-134,CONTACT-133,2024-12-05,2024-12-17,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-154,ORG-135,CONTACT-134,2024-12-05,2024-12-05,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-155,ORG-136,CONTACT-135,2024-12-12,2024-12-12,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-156,ORG-058,CONTACT-057,2024-12-12,2024-12-13,Technology for Impact Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-157,ORG-137,CONTACT-136,2024-10-04,2024-12-16,Tourism and Destinations Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-158,ORG-138,CONTACT-137,2024-10-14,2024-12-12,Tourism and Destinations Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-159,ORG-139,CONTACT-138,2024-10-31,2024-12-10,Tourism and Destinations Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-160,ORG-140,CONTACT-139,2024-11-06,2024-12-13,Tourism and Destinations Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-161,ORG-141,CONTACT-140,2024-12-09,2024-12-12,Tourism and Destinations Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-162,ORG-142,CONTACT-141,2024-12-10,2024-12-10,Tourism and Destinations Award,100,Closed,No,No,Submitted,,No,No,No Notes
+APP-163,ORG-109,CONTACT-108,2024-12-12,2024-12-16,Tourism and Destinations Award,100,Closed,No,No,Submitted,,Yes,No,Other Note
+APP-164,ORG-143,CONTACT-142,2024-12-13,2024-12-13,Tourism and Destinations Award,100,Closed,No,No,Submitted,,Yes,No,Other Note

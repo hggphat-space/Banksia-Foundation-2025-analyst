@@ -1,0 +1,165 @@
+Application_ID,Form_Created,Created_Month,Updated,Days_Active,Award_Category,Category_Selected,Progress_Pct,Progress_Stage,Form_Status,Withdrawn_Flag,Extension_Flag,Outcome,Funnel_Stage,Issue_Type,High_Intent_Lost_Lead,Lead_Score,Segment
+APP-001,2024-08-14,2024-08,2024-08-14,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,0.0,Category Guidance Needed
+APP-002,2024-08-15,2024-08,2024-08-15,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,No Response,No,0.0,Category Guidance Needed
+APP-003,2024-08-19,2024-08,2024-09-20,32,No Category Selected,No,19,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Next Year Opportunity,No,22.6,Next-Year Opportunity
+APP-004,2024-08-20,2024-08,2024-08-20,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Duplicate,No,0.0,Category Guidance Needed
+APP-005,2024-09-10,2024-09,2024-12-11,92,Agriculture and Primary Industries Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Category Confusion,No,70.0,Converted
+APP-006,2024-09-12,2024-09,2024-12-11,90,Agriculture and Primary Industries Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Category Confusion,No,70.0,Converted
+APP-007,2024-08-28,2024-08,2024-08-28,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Next Year Opportunity,No,5.0,Next-Year Opportunity
+APP-008,2024-09-05,2024-09,2024-12-12,98,Small to Medium Business Leadership Award,Yes,88,75-99% Near Complete,Open,Yes,No,Withdrawn,Withdrawn,No Response,Yes,65.2,High-Intent Lost Lead
+APP-009,2024-11-18,2024-11,2024-12-13,25,Agriculture and Primary Industries Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-010,2024-11-24,2024-11,2024-12-04,10,Agriculture and Primary Industries Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-011,2024-11-27,2024-11,2024-12-16,19,Agriculture and Primary Industries Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-012,2024-09-12,2024-09,2024-09-20,8,Circular Economy Award,Yes,20,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Timing / Capacity,No,53.0,Early-Stage Low Intent
+APP-013,2024-12-05,2024-12,2024-12-12,7,Agriculture and Primary Industries Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-014,2024-09-13,2024-09,2024-09-13,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Duplicate,No,0.0,Category Guidance Needed
+APP-015,2024-09-13,2024-09,2024-11-01,49,Tourism and Destinations Award,Yes,38,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,45.2,Mid-Progress Nurture
+APP-016,2024-12-11,2024-12,2024-12-16,5,Agriculture and Primary Industries Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,60.0,Converted
+APP-017,2024-09-19,2024-09,2024-09-19,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Timing / Capacity,No,15.0,Category Guidance Needed
+APP-018,2024-09-19,2024-09,2024-09-20,1,"Healthy Planet, Healthy People Award",Yes,59,50-74% Advanced,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,Yes,43.6,High-Intent Lost Lead
+APP-019,2024-12-13,2024-12,2024-12-13,0,Agriculture and Primary Industries Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,60.0,Converted
+APP-020,2024-09-18,2024-09,2024-12-16,89,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-021,2024-09-30,2024-09,2024-09-30,0,Tourism and Destinations Award,Yes,28,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Timing / Capacity,No,46.2,Mid-Progress Nurture
+APP-022,2024-09-30,2024-09,2024-10-09,9,Large Business Leadership Award,Yes,25,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,40.0,Mid-Progress Nurture
+APP-023,2024-10-09,2024-10,2024-12-03,55,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Funding / Payment,No,85.0,Converted
+APP-024,2024-10-03,2024-10,2024-12-13,71,Biodiversity Award,Yes,20,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Next Year Opportunity,No,43.0,Next-Year Opportunity
+APP-025,2024-10-25,2024-10,2024-11-29,35,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-026,2024-11-06,2024-11,2024-12-03,27,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Funding / Payment,No,85.0,Converted
+APP-027,2024-10-09,2024-10,2024-10-09,0,Energy Innovation Award,Yes,13,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Next Year Opportunity,No,30.2,Next-Year Opportunity
+APP-028,2024-11-19,2024-11,2024-12-12,23,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-029,2024-10-10,2024-10,2024-10-14,4,Tourism and Destinations Award,Yes,71,50-74% Advanced,Open,Yes,No,Withdrawn,Withdrawn,Funding / Payment,Yes,63.4,High-Intent Lost Lead
+APP-030,2024-11-22,2024-11,2024-12-12,20,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-031,2024-10-12,2024-10,2024-10-12,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Duplicate,No,0.0,Category Guidance Needed
+APP-032,2024-11-25,2024-11,2024-12-09,14,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-033,2024-11-27,2024-11,2024-12-11,14,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-034,2024-12-11,2024-12,2024-12-19,8,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-035,2024-12-12,2024-12,2024-12-12,0,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Category Confusion,No,60.0,Converted
+APP-036,2024-10-16,2024-10,2024-10-16,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Next Year Opportunity,No,5.0,Next-Year Opportunity
+APP-037,2024-12-16,2024-12,2024-12-19,3,Biodiversity Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-038,2024-09-09,2024-09,2024-12-11,93,Built Environment and Infrastructure Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-039,2024-09-26,2024-09,2024-12-11,76,Built Environment and Infrastructure Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-040,2024-11-05,2024-11,2024-11-06,1,Built Environment and Infrastructure Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,60.0,Converted
+APP-041,2024-11-08,2024-11,2024-12-18,40,Built Environment and Infrastructure Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-042,2024-10-25,2024-10,2024-10-25,0,"Healthy Planet, Healthy People Award",Yes,11,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,No Response,No,24.4,Early-Stage Low Intent
+APP-043,2024-10-30,2024-10,2024-11-07,8,Marketing and Communications for Impact Award,Yes,25,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Funding / Payment,No,55.0,Mid-Progress Nurture
+APP-044,2024-11-14,2024-11,2024-12-16,32,Built Environment and Infrastructure Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-045,2024-12-06,2024-12,2024-12-16,10,Built Environment and Infrastructure Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Funding / Payment,No,85.0,Converted
+APP-046,2024-12-13,2024-12,2024-12-13,0,Built Environment and Infrastructure Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,60.0,Converted
+APP-047,2024-12-13,2024-12,2024-12-16,3,Built Environment and Infrastructure Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,60.0,Converted
+APP-048,2024-08-21,2024-08,2024-12-18,119,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-049,2024-11-01,2024-11,2024-11-01,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,0.0,Category Guidance Needed
+APP-050,2024-11-01,2024-11,2024-11-01,0,Circular Economy Award,Yes,3,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,21.2,Early-Stage Low Intent
+APP-051,2024-09-24,2024-09,2024-12-12,79,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-052,2024-10-01,2024-10,2024-12-09,69,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-053,2024-10-12,2024-10,2024-12-17,66,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Category Confusion,No,70.0,Converted
+APP-054,2024-11-05,2024-11,2024-12-16,41,Technology for Impact Award,Yes,75,75-99% Near Complete,Open,No,No,Open Partial,In Progress,Category Confusion,No,60.0,Mid-Progress Nurture
+APP-055,2024-11-05,2024-11,2024-12-13,38,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-056,2024-11-21,2024-11,2024-12-13,22,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-057,2024-11-05,2024-11,2024-11-05,0,Biodiversity Award,Yes,34,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Timing / Capacity,No,48.6,Mid-Progress Nurture
+APP-058,2024-12-04,2024-12,2024-12-13,9,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Category Confusion,No,70.0,Converted
+APP-059,2024-12-04,2024-12,2024-12-11,7,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-060,2024-12-12,2024-12,2024-12-13,1,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-061,2024-12-12,2024-12,2024-12-13,1,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-062,2024-12-15,2024-12,2024-12-21,6,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,60.0,Converted
+APP-063,2024-12-16,2024-12,2024-12-16,0,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-064,2024-11-07,2024-11,2024-11-07,0,Marketing and Communications for Impact Award,Yes,13,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,25.2,Early-Stage Low Intent
+APP-065,2024-11-08,2024-11,2024-11-08,0,Built Environment and Infrastructure Award,Yes,2,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,20.8,Early-Stage Low Intent
+APP-066,2024-12-18,2024-12,2024-12-20,2,Business Services and Solutions Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Category Confusion,No,60.0,Converted
+APP-067,2024-11-11,2024-11,2024-11-11,0,Built Environment and Infrastructure Award,Yes,3,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Other Note,No,21.2,Early-Stage Low Intent
+APP-068,2024-08-20,2024-08,2024-12-18,120,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-069,2024-09-10,2024-09,2024-12-11,92,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-070,2024-11-12,2024-11,2024-12-16,34,Technology for Impact Award,Yes,88,75-99% Near Complete,Open,Yes,No,Withdrawn,Withdrawn,Next Year Opportunity,Yes,70.2,High-Intent Lost Lead
+APP-071,2024-10-10,2024-10,2024-12-11,62,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-072,2024-10-23,2024-10,2024-12-14,52,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Funding / Payment,No,85.0,Converted
+APP-073,2024-10-24,2024-10,2024-12-09,46,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Next Year Opportunity,No,75.0,Converted
+APP-074,2024-10-24,2024-10,2024-12-12,49,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Response,No,70.0,Converted
+APP-075,2024-10-25,2024-10,2024-12-03,39,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-076,2024-11-18,2024-11,2024-11-18,0,"Healthy Planet, Healthy People Award",Yes,38,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,35.2,Mid-Progress Nurture
+APP-077,2024-11-18,2024-11,2024-11-18,0,No Category Selected,No,25,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,No Response,No,10.0,Category Guidance Needed
+APP-078,2024-10-30,2024-10,2024-12-11,42,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-079,2024-11-01,2024-11,2024-12-03,32,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-080,2024-11-06,2024-11,2024-11-06,0,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-081,2024-11-19,2024-11,2024-11-19,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,0.0,Category Guidance Needed
+APP-082,2024-11-13,2024-11,2024-12-19,36,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-083,2024-11-19,2024-11,2024-12-13,24,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-084,2024-11-21,2024-11,2024-11-21,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Category Confusion,No,0.0,Category Guidance Needed
+APP-085,2024-11-21,2024-11,2024-11-21,0,Built Environment and Infrastructure Award,Yes,13,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,25.2,Early-Stage Low Intent
+APP-086,2024-11-22,2024-11,2024-11-22,0,Circular Economy Award,Yes,2,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,20.8,Early-Stage Low Intent
+APP-087,2024-11-21,2024-11,2024-12-16,25,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-088,2024-11-25,2024-11,2024-12-18,23,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-089,2024-12-05,2024-12,2024-12-05,0,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-090,2024-12-06,2024-12,2024-12-11,5,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,60.0,Converted
+APP-091,2024-12-06,2024-12,2024-12-16,10,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-092,2024-12-12,2024-12,2024-12-16,4,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-093,2024-11-26,2024-11,2024-11-26,0,Diversity and Inclusion Award,Yes,25,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Funding / Payment,No,45.0,Mid-Progress Nurture
+APP-094,2024-11-26,2024-11,2024-11-26,0,"Healthy Planet, Healthy People Award",Yes,25,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,30.0,Mid-Progress Nurture
+APP-095,2024-11-26,2024-11,2024-11-26,0,Biodiversity Award,Yes,2,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,20.8,Early-Stage Low Intent
+APP-096,2024-12-13,2024-12,2024-12-16,3,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-097,2024-11-26,2024-11,2024-11-26,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,Duplicate,No,0.0,Category Guidance Needed
+APP-098,2024-11-26,2024-11,2024-11-26,0,Marketing and Communications for Impact Award,Yes,13,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Follow-up Activity,No,25.2,Early-Stage Low Intent
+APP-099,2024-12-16,2024-12,2024-12-18,2,Circular Economy Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-100,2024-10-08,2024-10,2024-12-16,69,Diversity and Inclusion Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-101,2024-11-11,2024-11,2024-12-16,35,Diversity and Inclusion Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Category Confusion,No,70.0,Converted
+APP-102,2024-11-22,2024-11,2024-12-13,21,Diversity and Inclusion Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-103,2024-11-28,2024-11,2024-11-28,0,Biodiversity Award,Yes,45,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Other Note,No,38.0,Mid-Progress Nurture
+APP-104,2024-11-26,2024-11,2024-12-13,17,Diversity and Inclusion Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-105,2024-12-06,2024-12,2024-12-06,0,Diversity and Inclusion Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Funding / Payment,No,75.0,Converted
+APP-106,2024-12-02,2024-12,2024-12-02,0,Marketing and Communications for Impact Award,Yes,39,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Category Confusion,No,35.6,Mid-Progress Nurture
+APP-107,2024-12-03,2024-12,2024-12-03,0,Biodiversity Award,Yes,100,100% Complete,Open,Yes,No,Withdrawn,Withdrawn,Funding / Payment,Yes,75.0,High-Intent Lost Lead
+APP-108,2024-12-10,2024-12,2024-12-11,1,Diversity and Inclusion Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-109,2024-12-03,2024-12,2024-12-03,0,Circular Economy Award,Yes,34,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Category Confusion,No,33.6,Mid-Progress Nurture
+APP-110,2024-12-03,2024-12,2024-12-03,0,Business Services and Solutions Award,Yes,50,50-74% Advanced,Open,Yes,No,Withdrawn,Withdrawn,Timing / Capacity,Yes,55.0,High-Intent Lost Lead
+APP-111,2024-12-13,2024-12,2024-12-13,0,Diversity and Inclusion Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Funding / Payment,No,75.0,Converted
+APP-112,2024-11-01,2024-11,2024-11-14,13,Energy Innovation Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-113,2024-12-04,2024-12,2024-12-12,8,Supply Chain and Responsible Procurement Award,Yes,9,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Other Note,No,33.6,Early-Stage Low Intent
+APP-114,2024-11-06,2024-11,2024-11-28,22,Energy Innovation Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-115,2024-11-28,2024-11,2024-12-18,20,Energy Innovation Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,70.0,Converted
+APP-116,2024-12-04,2024-12,2024-12-20,16,Energy Innovation Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-117,2024-12-06,2024-12,2024-12-06,0,Energy Innovation Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Follow-up Activity,No,60.0,Converted
+APP-118,2024-12-12,2024-12,2024-12-16,4,Energy Innovation Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-119,2024-12-16,2024-12,2024-12-16,0,Energy Innovation Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-120,2024-12-05,2024-12,2024-12-05,0,"Healthy Planet, Healthy People Award",Yes,25,25-49% Mid,Open,Yes,No,Withdrawn,Withdrawn,Other Note,No,30.0,Mid-Progress Nurture
+APP-121,2024-11-15,2024-11,2024-12-16,31,"Healthy Planet, Healthy People Award",Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-122,2024-11-17,2024-11,2024-11-25,8,"Healthy Planet, Healthy People Award",Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Category Confusion,No,70.0,Converted
+APP-123,2024-11-26,2024-11,2024-12-04,8,"Healthy Planet, Healthy People Award",Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-124,2024-12-09,2024-12,2024-12-15,6,"Healthy Planet, Healthy People Award",Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-125,2024-12-17,2024-12,2024-12-19,2,"Healthy Planet, Healthy People Award",Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-126,2024-11-04,2024-11,2024-12-12,38,Large Business Leadership Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-127,2024-12-10,2024-12,2024-12-16,6,Large Business Leadership Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-128,2024-12-10,2024-12,2024-12-16,6,Large Business Leadership Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-129,2024-12-12,2024-12,2024-12-18,6,Large Business Leadership Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Funding / Payment,No,75.0,Converted
+APP-130,2024-10-15,2024-10,2024-12-13,59,Marketing and Communications for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-131,2024-12-10,2024-12,2024-12-13,3,Biodiversity Award,Yes,50,50-74% Advanced,Open,Yes,No,Withdrawn,Withdrawn,Next Year Opportunity,Yes,45.0,High-Intent Lost Lead
+APP-132,2024-11-04,2024-11,2024-12-13,39,Marketing and Communications for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-133,2024-11-13,2024-11,2024-12-12,29,Marketing and Communications for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-134,2024-11-25,2024-11,2024-12-11,16,Marketing and Communications for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,70.0,Converted
+APP-135,2024-12-12,2024-12,2024-12-13,1,Marketing and Communications for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-136,2024-11-02,2024-11,2024-12-16,44,Small to Medium Business Leadership Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-137,2024-12-03,2024-12,2024-12-11,8,Small to Medium Business Leadership Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-138,2024-12-12,2024-12,2024-12-12,0,Small to Medium Business Leadership Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-139,2024-12-13,2024-12,2024-12-16,3,Small to Medium Business Leadership Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-140,2024-11-26,2024-11,2024-12-18,22,Supply Chain and Responsible Procurement Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-141,2024-12-04,2024-12,2024-12-13,9,Supply Chain and Responsible Procurement Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-142,2024-12-06,2024-12,2024-12-06,0,Supply Chain and Responsible Procurement Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-143,2024-12-12,2024-12,2024-12-12,0,No Category Selected,No,0,0% Not Started,Open,Yes,No,Withdrawn,Withdrawn,No Notes,No,0.0,Category Guidance Needed
+APP-144,2024-12-11,2024-12,2024-12-16,5,Supply Chain and Responsible Procurement Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-145,2024-12-11,2024-12,2024-12-13,2,Supply Chain and Responsible Procurement Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-146,2024-10-15,2024-10,2024-12-16,62,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-147,2024-11-01,2024-11,2024-12-03,32,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-148,2024-11-06,2024-11,2024-11-06,0,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-149,2024-11-06,2024-11,2024-12-19,43,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-150,2024-11-11,2024-11,2024-12-10,29,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-151,2024-11-28,2024-11,2024-12-16,18,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-152,2024-12-13,2024-12,2024-12-13,0,Business Services and Solutions Award,Yes,20,1-24% Early,Open,Yes,No,Withdrawn,Withdrawn,Next Year Opportunity,No,33.0,Next-Year Opportunity
+APP-153,2024-12-05,2024-12,2024-12-17,12,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-154,2024-12-05,2024-12,2024-12-05,0,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-155,2024-12-12,2024-12,2024-12-12,0,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-156,2024-12-12,2024-12,2024-12-13,1,Technology for Impact Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-157,2024-10-04,2024-10,2024-12-16,73,Tourism and Destinations Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-158,2024-10-14,2024-10,2024-12-12,59,Tourism and Destinations Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-159,2024-10-31,2024-10,2024-12-10,40,Tourism and Destinations Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-160,2024-11-06,2024-11,2024-12-13,37,Tourism and Destinations Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,70.0,Converted
+APP-161,2024-12-09,2024-12,2024-12-12,3,Tourism and Destinations Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-162,2024-12-10,2024-12,2024-12-10,0,Tourism and Destinations Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,No Notes,No,60.0,Converted
+APP-163,2024-12-12,2024-12,2024-12-16,4,Tourism and Destinations Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
+APP-164,2024-12-13,2024-12,2024-12-13,0,Tourism and Destinations Award,Yes,100,100% Complete,Closed,No,No,Submitted,Converted,Other Note,No,60.0,Converted
